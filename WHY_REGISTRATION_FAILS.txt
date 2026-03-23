@@ -1,0 +1,66 @@
+# 🚨 REGISTRATION FAILED - HERE'S WHY
+
+## Current Status:
+❌ MongoDB: NOT RUNNING
+✅ Backend: Running (but can't connect to database)
+❌ Frontend: Not started yet
+
+---
+
+## What You Need To Do:
+
+### 🎯 EASIEST SOLUTION (5 minutes):
+
+1. Go to: https://www.mongodb.com/cloud/atlas/register
+2. Create FREE account
+3. Create FREE cluster
+4. Get connection string
+5. Update `backend\.env` file with connection string
+6. Restart backend
+7. Start frontend
+8. Register successfully! ✅
+
+**Detailed steps in: MONGODB_FIX.md**
+
+---
+
+## OR Install MongoDB Locally:
+
+1. Download: https://www.mongodb.com/try/download/community
+2. Install with "Install as Service" checked
+3. Restart computer
+4. Start backend
+5. Start frontend
+6. Register successfully! ✅
+
+---
+
+## Current Error:
+```
+MongoDB connection error: connect ECONNREFUSED
+```
+
+This means: **No database is running**
+
+---
+
+## Quick Check:
+
+Open Command Prompt and type:
+```bash
+mongod --version
+```
+
+**If you see:** "mongod is not recognized"
+→ MongoDB is NOT installed
+→ Use MongoDB Atlas (cloud option)
+
+**If you see:** Version number
+→ MongoDB is installed but not running
+→ Run: `net start MongoDB`
+
+---
+
+**👉 Recommended: Use MongoDB Atlas (cloud) - No installation needed!**
+
+**Read MONGODB_FIX.md for complete instructions.**
